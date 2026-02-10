@@ -1,0 +1,310 @@
+/* =====================================
+   COLORES CORPORATIVOS - VEIHUV
+   Azul Corporativo: #2c4370
+   ===================================== */
+
+:root {
+    --corporate-primary: #2c4370;
+    --corporate-dark: #1f2e4d;
+    --corporate-light: #3a5491;
+    --corporate-white: #ffffff;
+}
+
+/* =====================================
+   BOTONES
+   ===================================== */
+
+.btn-primary {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--corporate-dark) !important;
+    border-color: var(--corporate-dark) !important;
+    color: var(--corporate-white) !important;
+}
+
+.btn-outline-primary {
+    border-color: var(--corporate-primary) !important;
+    color: var(--corporate-primary) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+/* =====================================
+   ENLACES
+   ===================================== */
+
+a:not(.nav-link):not(.dropdown-item):not(.brand-link) {
+    color: var(--corporate-primary);
+}
+
+a:not(.nav-link):not(.dropdown-item):not(.brand-link):hover {
+    color: var(--corporate-dark);
+}
+
+/* =====================================
+   CARDS Y PANELES
+   ===================================== */
+
+.card-primary {
+    border-color: var(--corporate-primary) !important;
+}
+
+.card-primary .card-header {
+    background-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-outline-primary {
+    border-color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   INFO BOXES Y WIDGETS
+   ===================================== */
+
+.info-box .info-box-icon {
+    background-color: var(--corporate-primary) !important;
+}
+
+.info-box-icon.bg-primary {
+    background-color: var(--corporate-primary) !important;
+}
+
+/* Asegurar que todos los íconos dentro de info-box-icon sean blancos */
+.info-box-icon i,
+.info-box .info-box-icon i {
+    color: #ffffff !important;
+}
+
+/* =====================================
+   SMALL BOXES (Dashboard)
+   ===================================== */
+
+.small-box {
+    border-radius: 8px;
+}
+
+.small-box.bg-primary,
+.bg-primary {
+    background-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+.small-box .icon {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.small-box .icon i {
+    color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* =====================================
+   BADGES Y LABELS
+   ===================================== */
+
+.badge-primary {
+    background-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+.label-primary {
+    background-color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   DATATABLES
+   ===================================== */
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background-color: var(--corporate-primary) !important;
+    color: white !important;
+    border-color: var(--corporate-primary) !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background-color: var(--corporate-light) !important;
+    color: white !important;
+    border-color: var(--corporate-light) !important;
+}
+
+/* =====================================
+   FORMULARIOS
+   ===================================== */
+
+.form-control:focus {
+    border-color: var(--corporate-primary) !important;
+    box-shadow: 0 0 0 0.2rem rgba(44, 67, 112, 0.25) !important;
+}
+
+.custom-control-input:checked~.custom-control-label::before {
+    border-color: var(--corporate-primary) !important;
+    background-color: var(--corporate-primary) !important;
+}
+
+.custom-switch .custom-control-input:checked~.custom-control-label::before {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   TABS Y NAVEGACIÓN
+   ===================================== */
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    background-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+.nav-tabs .nav-link.active {
+    border-color: var(--corporate-primary) var(--corporate-primary) #fff !important;
+    color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   PAGINACIÓN
+   ===================================== */
+
+.pagination .page-item.active .page-link {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+}
+
+.pagination .page-link:hover {
+    color: var(--corporate-primary);
+}
+
+/* =====================================
+   PROGRESS BARS
+   ===================================== */
+
+.progress-bar {
+    background-color: var(--corporate-primary) !important;
+}
+
+.bg-primary {
+    background-color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   ALERTS
+   ===================================== */
+
+.alert-primary {
+    background-color: rgba(44, 67, 112, 0.1) !important;
+    border-color: var(--corporate-primary) !important;
+    color: var(--corporate-dark) !important;
+}
+
+/* =====================================
+   TEXT COLORS
+   ===================================== */
+
+.text-primary {
+    color: var(--corporate-primary) !important;
+}
+
+a.text-primary:hover,
+a.text-primary:focus {
+    color: var(--corporate-dark) !important;
+}
+
+/* =====================================
+   BORDER COLORS
+   ===================================== */
+
+.border-primary {
+    border-color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   MODALES
+   ===================================== */
+
+.modal-header {
+    background-color: var(--corporate-primary) !important;
+    color: var(--corporate-white) !important;
+    border-bottom: none !important;
+}
+
+.modal-header .close {
+    color: var(--corporate-white) !important;
+    opacity: 0.8;
+    text-shadow: none;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+    color: var(--corporate-white) !important;
+}
+
+.modal-title {
+    color: var(--corporate-white) !important;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+}
+
+/* Modal con variante primary */
+.modal-primary .modal-header {
+    background-color: var(--corporate-primary) !important;
+}
+
+/* Botones dentro de modales */
+.modal-footer .btn-primary,
+.modal-body .btn-primary {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+}
+
+.modal-footer .btn-primary:hover,
+.modal-body .btn-primary:hover {
+    background-color: var(--corporate-dark) !important;
+    border-color: var(--corporate-dark) !important;
+}
+
+/* SweetAlert2 modales */
+.swal2-popup .swal2-title {
+    color: var(--corporate-primary) !important;
+}
+
+.swal2-confirm {
+    background-color: var(--corporate-primary) !important;
+    border-color: var(--corporate-primary) !important;
+}
+
+.swal2-confirm:hover,
+.swal2-confirm:focus {
+    background-color: var(--corporate-dark) !important;
+    border-color: var(--corporate-dark) !important;
+}
+
+/* =====================================
+   SPINNERS Y LOADERS
+   ===================================== */
+
+.spinner-border.text-primary {
+    color: var(--corporate-primary) !important;
+}
+
+/* =====================================
+   OVERLAYS
+   ===================================== */
+
+.overlay-wrapper .overlay.dark {
+    background-color: rgba(44, 67, 112, 0.7) !important;
+}
